@@ -9,5 +9,5 @@ All submissions to the [MITE Submission System](https://mite.bioinformatics.nl/s
 - The Lead Reviewer can fix any concerns and posts the updated file content in a comment; the Lead Reviewer adds their ORCID to the reviewer list.
 - The Lead Reviewer removes the `BBBBBB...` reviewer ID which is only a placeholder indicating all validation steps have passed.
 - Any concerns by other Reviewers can be addressed/discussed in the Issue. All participating Auxiliary Reviewers are eligible that their ORCIDs are taken up in the reviewer list of the file
-- Once all concerns are resolved, the Lead Reviewer prepares the final file content as a separate json-file and attaches it as a file attachment to the Issue and links the PR to the currently open Pull Request
+- Once all concerns are resolved, the Lead Reviewer prepares the final file content as a separate json-file and attaches it as a file attachment to the Issue and links Issue to the currently open Pull Request
 - During the Monthly Update, the file will be taken and added to the Pull Request, where it undergoes final corrections, and is then merged into `main`.
