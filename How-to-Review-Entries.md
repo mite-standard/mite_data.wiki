@@ -1,13 +1,19 @@
 ## Overview
 
-All submissions to the [MITE Submission System](https://mite.bioinformatics.nl/submission/) are first screened to detect any problematic content, and then uploaded as Issues to the `mite_data` website. After review by one or more Reviewers, the MITE json entries are attached to the currently open Monthly Update Pull Request. At the end of the month, the release is prepared, final checks are performed, and the update is merged into main. This update is automatically pulled to Zenodo, from where it can be downloaded (e.g. when updating the MITE webpage.
+All submissions to the [MITE Submission System](https://mite.bioinformatics.nl/submission/) are first screened to detect any problematic content, and then uploaded as Issues to the `mite_data` website. After review by one or more Reviewers, the MITE json entries are attached to the currently open Monthly Update Pull Request into the Main Branch. At the end of the month, the release is prepared, final checks are performed, and the update is merged into the Main Branch. This update is automatically pulled to Zenodo, from where it can be downloaded (e.g. when updating the MITE webpage.
 
 ## Review procedure
 
-- During the Issue upload, the complete reviewer pool is notified. Any of the Reviewers can pick up the Issue by assigning themselves. This is on a first-come-first-served principle; the Reviewer that assigns themselves first is the Lead Reviewer, and any other Reviewers following can be Auxiliary Reviewers. The Lead Reviewer is ultimately responsible for preparing the final file (see below)
-- The Lead Reviewer checks the content for factual correctness. Any submission via the MITE submission portal should have passed the automated checks of `mite_extras` (i.e. when the reaction SMARTS is applied, does the substrate lead to the product(s)?), but it does not hurt to double-check.
-- The Lead Reviewer can fix any concerns and posts the updated file content in a comment; the Lead Reviewer adds their ORCID to the reviewer list.
-- The Lead Reviewer removes the `BBBBBB...` reviewer ID which is only a placeholder indicating all validation steps have passed.
-- Any concerns by other Reviewers can be addressed/discussed in the Issue. All participating Auxiliary Reviewers are eligible that their ORCIDs are taken up in the reviewer list of the file
-- Once all concerns are resolved, the Lead Reviewer prepares the final file content as a separate json-file and attaches it as a file attachment to the Issue and links Issue to the currently open Pull Request
-- During the Monthly Update, the file will be taken and added to the Pull Request, where it undergoes final corrections, and is then merged into `main`.
+- The Issue creation automatically notifies the complete Reviewer pool by email. Any of the Reviewers can pick up the Issue by assigning themselves. The Reviewer that assigns themselves first is the Lead Reviewer, and any other Reviewers are Auxiliary Reviewers. The Lead Reviewer is ultimately responsible for preparing the final version of the entry.
+- The Lead Reviewer checks the content for factual correctness, especially with regard to the reaction SMARTS substrate specificity.
+- If necessary, corrections can be specified and discussed in comments.
+- The Lead Reviewer acts as moderator and is responsible to prepare the final version of the submission (as code block '``` ```').
+- All participating Reviewers add their ORCIDs to the "reviewers" field in the changelog; the placeholder ID "BBBBBB..." is removed.
+- Once the review is completed, the 'Review' tag is added to the file, and the Monthly Pull Request is referenced e.g. `#35`.
+- During the monthly update, the file will be added to the Pull Request, and final checks are performed (e.g. duplicate entries).
+- Once the Monthly Pull Request is merged into the Main Branch, it is uploaded to Zenodo, from where the data is pulled into the MITE webpage.
+
+## FAQs
+
+- Q: Can entries be rejected? A: Yes, but it should be only in exceptional cases (unspecific reactions)
+
