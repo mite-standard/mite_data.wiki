@@ -9,7 +9,7 @@ All submissions to the [MITE Submission System](https://mite.bioinformatics.nl/s
 - If necessary, corrections can be specified and discussed in comments.
 - The Lead Reviewer acts as moderator and is responsible to prepare the final version of the submission (as code block '``` ```').
 - All participating Reviewers add their ORCIDs to the "reviewers" field in the changelog; the placeholder ID "BBBBBB..." is removed.
-- Once the review is completed, the 'Review' tag is added to the file, and the Monthly Pull Request is referenced e.g. `#35`.
+- Once the review is completed, the "Reviewed" label is added to the issue, and the Monthly Pull Request is referenced e.g. `#35`.
 - During the monthly update, the file will be added to the Pull Request, and final checks are performed (e.g. duplicate entries).
 - Once the Monthly Pull Request is merged into the Main Branch, it is uploaded to Zenodo, from where the data is pulled into the MITE webpage.
 
