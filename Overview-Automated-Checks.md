@@ -1,6 +1,6 @@
 `mite_data` employs automated checks using both `pre-commit` and CI/CD using GitHub Actions. 
 
-`pre-commit` applies checks only to new/modified files, while the CI/CD workflow checks all files.
+`pre-commit` applies checks only to new/modified files. The CI/CD workflow tests changed files on a pull request to main, and checks all files on a push to main (i.e. when a branch is merged into main).
 
 Here, the automated checks are summarized (written for `mite_data v1.12`)
 
