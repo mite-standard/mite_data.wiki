@@ -1,12 +1,11 @@
 ## Overview
 
-All submissions to the [MITE Submission System](https://mite.bioinformatics.nl/submission/) are submitted as draft pull requests (PRs) to the `mite_data` GitHub repository. The reviewer pool is notified by email, and any registered reviewer can claim the entry by assigning themself to the PR. The reviewer inspects the preview and reviews it following the Review Guidelines laid out below. Reviewers can modify the pending entry to fix small issues, then add their ORCID, and download the entry. Then, they attach the entry file to the pull request, and add the tag "Reviewed".
+All submissions to the [MITE Submission System](https://mite.bioinformatics.nl/submission/) are submitted as pull requests (PRs) to the `mite_data` GitHub repository. The reviewer pool is notified by email, and any registered reviewer can claim the entry by assigning themself to the PR. The reviewer inspects the preview and reviews it following the Review Guidelines laid out below. Reviewers can modify the pending entry to fix small issues, then add their ORCID, and download the entry. Then, they attach the entry file to the pull request, and add the tag "Reviewed".
 
 ## Review Guidelines
 
 - [ ] Assign yourself to the PR
 - [ ] Open the preview link to inspect the entry 
-- [ ] Does the reaction(s) have a blue highlight to them? If not -> missing reaction SMARTS indexing.
 - [ ] Are the reaction(s) described as such in the linked literature reference(s)?
 - [ ] On the **Reaction Information** tab, does the **Tailoring** term match the described reaction?
 - [ ] On the **Reaction Information** tab, do the **Evidence** terms match the experimental data described in the reference(s)?
@@ -15,7 +14,11 @@ All submissions to the [MITE Submission System](https://mite.bioinformatics.nl/s
 - [ ] Is the **Enzyme Description** concise?
 - [ ] Are the **Database References** correct? Are they pointing to the correct organism as described in the literature reference(s)?
 - [ ] Are the **Cofactors** correct? If they are missing, are there any cofactors known that can be added?
-- [ ] Post-review: Download the entry, attach the file as a comment to the PR, and add the **Reviewed** tag
+
+If all is correct, confirm the review by hitting `Approve`
+
+<img width="392" height="98" alt="image" src="https://github.com/user-attachments/assets/31a5434b-881f-4664-b7a1-e73a39287030" />
+
 
 
 ## FAQs
