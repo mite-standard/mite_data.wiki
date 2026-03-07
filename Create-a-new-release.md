@@ -88,7 +88,7 @@ Then, you can create a new Release via the GitHub GUI. See also the README for f
 
 #### 4) Finishing 
 
-Once the release is prepared, it is automatically grabbed and archived by Zenodo. To complete the release, you have to also update another repository, [mite_web_extras](https://github.com/mite-standard/mite_web_extras). See the respective [Wiki for next steps](https://github.com/mite-standard/mite_web_extras/wiki/Create-a-new-release)
+Once the release is prepared, it is automatically grabbed and archived by [Zenodo](https://zenodo.org/records/18806474). Go check if the release has been synced (if not, there is likely an issue with the metadata - investigate). To complete the release, you have to also update another repository, [mite_web_extras](https://github.com/mite-standard/mite_web_extras). See the respective [Wiki for next steps](https://github.com/mite-standard/mite_web_extras/wiki/Create-a-new-release)
 
 
 
