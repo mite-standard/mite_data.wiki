@@ -15,7 +15,7 @@ Importantly, this branching workflow is run automatically in the background when
 
 Fig. 1: MITE follows the Git branching model. A) for each new or modified existing entry, a feature branch is branched out of the main branch. B) entries undergo review by MITE reviewers. C) Only if an entry is approved and passes all validation checks, the feature branch can be merged back into the main branch. The feature branch is deleted and the entry now resides in the canonical dataset.
 
-### Pull request statuses
+### Pull request status
 
 There are four types of pull request statuses:
 
@@ -54,7 +54,7 @@ CI/CD run via GitHub Actions can tell you more about reasons for failure. For th
 
 ## How to create a new release
 
-*Nota bene: this step-by-step guide assumes that you have maintainer rights in the [mite_data repository](https://github.com/mite-standard/mite_data) and can merge entries.*
+*Nota bene: this step-by-step guide assumes that you have maintainer rights in the [mite_data repository](https://github.com/mite-standard/mite_data) and can merge entries. Also, all releases have to be first discussed and coordinated with the MITE coordinators.*
 
 #### 1) Inspect the open PRs (=pending entries).
 
