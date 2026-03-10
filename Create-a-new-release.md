@@ -61,6 +61,7 @@ CI/CD run via GitHub Actions can tell you more about reasons for failure. For th
 All passing reviewed entries can be merged. For all failing reviewed entries, check the logs for the reasons, and try to fix it. You can edit files in place using the GitHub GUI.
 <img width="332" height="155" alt="image" src="https://github.com/user-attachments/assets/80ffa063-03c4-481e-8f8e-63c4e2b04d54" />
 
+For new entries, you have to assign a new MITE ID. This should be the next-higher number (e.g. if the last MITE ID was 'MITE0000262', the new one should be 'MITE0000263'). Take care to not use any [reserved accessions](https://github.com/mite-standard/mite_data/blob/main/reserved/reserved_accessions.json).
 
 #### 2) Merge entries into main
 
