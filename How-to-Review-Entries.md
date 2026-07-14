@@ -4,7 +4,7 @@ All submissions to the [MITE Submission System](https://mite.bioinformatics.nl/s
 
 ## Review Guidelines
 
-- [ ] Assign yourself to the PR
+- [ ] Assign yourself to the PR (e.g. by answering the notification email you received)
 - [ ] Open the preview link to inspect the entry 
 - [ ] Are the reaction(s) described as such in the linked literature reference(s)? If the reaction is abstract (i.e. not a specific substrate-product pair), does the reaction depict the **minimal, experimentally verified common substructure** the tailoring enzyme needs for the reaction?
 - [ ] On the **Reaction Information** tab, does the **Tailoring** term accurately describe the reaction?
