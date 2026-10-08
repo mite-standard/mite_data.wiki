@@ -91,6 +91,19 @@ Then, you can create a new Release via the GitHub GUI. See also the README for f
 
 Once the release is prepared, it is automatically grabbed and archived by [Zenodo](https://zenodo.org/records/18806474). Go check if the release has been synced (if not, there is likely an issue with the metadata - investigate). To complete the release, you have to also update another repository, [mite_web_extras](https://github.com/mite-standard/mite_web_extras). See the respective [Wiki for next steps](https://github.com/mite-standard/mite_web_extras/wiki/Create-a-new-release)
 
+## Troubleshooting
+
+1. The automated artifact updates have caused a merge conflict! How can I fix that?
+This happens when an entry PR was manually merged and the automatically created artifacts were not successfully merged by the GitHub Bot before another entry PR was (manually) merged.
+In this case, the conflicting PR must be closed, and the artifacts must be manually generated locally.
+
+*Nota bene: the following instructions assume that you have a working development installation of [mite_data](https://github.com/mite-standard/mite_data/)*
+
+```
+TBA
+```
+
+
 
 
 
