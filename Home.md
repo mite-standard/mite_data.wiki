@@ -1,5 +1,28 @@
-Welcome to the mite_data wiki!
+# Welcome to the MITE Wiki!
 
-This wiki mainly serves as a reference for Reviewers and Developers. For data Contributors, a Help page is available on the [MITE Website](https://mite.bioinformatics.nl/help/).
+This Wiki serves as a landing page for new and experienced data contributors to learn more about the MITE biocuration process. Additionally, we have some information for the MITE reviewers, as well as maintainers.
+
+Interested? Dive into the Wiki by reading the [Introduction]()
+
+## Overview
+
+### For Contributors
+
+1. [Introduction]()
+2. [Database scope, entry explanation]()
+3. [Tutorial: MITE entry creation]()
+4. [Tutorial: Reaction SMARTS tutorial]()
+5. [Appendix: Biological databases]()
+6. [Frequently asked questions]()
+7. [Troubleshooting]()
+
+### For Reviewers
+
+8. [Tutorial: entry review]()
+
+### For Maintainers
+
+9. [Checklist: new release]()
+
 
 
