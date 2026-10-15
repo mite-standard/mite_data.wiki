@@ -6,9 +6,9 @@ To represent this information in a format that is both human- and machine-readab
 
 SMILES and SMARTS are line notations used to describe chemical structures. SMILES string represents a molecule by specifying its atoms and their connectivity, while a SMARTS string defines a search pattern of atoms and bonds. 
 
-For example, the SMILES string “C=C” represents ethylene, while the SMARTS string “[C]=[C]” matches both ethylene and propylene (“C=CC”).
+For example, the SMILES string `C=C` represents ethylene, while the SMARTS string `[C]=[C]` matches both ethylene and propylene (`C=CC`).
 
-Reaction SMARTS extend this concept by modeling chemical reactions, encapsulating the pattern matching of substrates and their conversion to products (“substrate(s)>>product(s)”). This system allows for the modeling of reactions and their application to SMILES strings.
+Reaction SMARTS extend this concept by modeling chemical reactions, encapsulating the pattern matching of substrates and their conversion to products (`substrate(s)>>product(s)`). This system allows for the modeling of reactions and their application to SMILES strings.
 
 In MITE, reaction SMARTS describe the substrate specificity and reactions of tailoring enzymes, while SMILES are used to represent the actual substrates and products of characterized reactions.
 
@@ -58,8 +58,13 @@ In this example, we will characterize the reaction of the enzyme PltM, a [phenol
 
 <img width="1307" height="1029" alt="image" src="https://github.com/user-attachments/assets/815790cd-80e7-4aeb-9196-7f044859d6d3" />
 
+## Examples
+
+Example for minimal amino acid sequence
+> see [MITE0000406](https://mite.lisc.univie.ac.at/repository/MITE0000406).
 
 
+*Author(s) of this page: Marcel Fröhlich, Susanna Kummer, Mitja M. Zdouc*
 
 
 
