@@ -18,7 +18,7 @@ Interested? Dive into the Wiki by reading the [Introduction]()
 
 ### For Reviewers
 
-8. [Tutorial: entry review]()
+8. [Tutorial: entry review](https://github.com/mite-standard/mite_data/wiki/Tutorial:-entry-review)
 
 ### For Maintainers
 
