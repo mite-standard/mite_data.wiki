@@ -13,5 +13,6 @@ MITE is a community-driven database, meaning that all entries are made by member
 Interested to learn more? Let's dive into the Wiki!
 
 
+*Author(s) of this page: Mitja M. Zdouc*
 
 
