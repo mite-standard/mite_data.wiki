@@ -1,6 +1,6 @@
 MITE relies on and cross-links with several biological databases.
 
-The most important databases are UniProt and NCBI GenPept. These databases store the protein sequences of tailoring enzymes, which MITE than annotates further.
+The most important databases are UniProt and NCBI GenPept. These databases store the protein sequences of tailoring enzymes, which MITE then annotates further.
 
 The other databases are used for cross-referencing the MITE entry with additional genomic and chemical information.
 
