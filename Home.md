@@ -22,7 +22,7 @@ Interested? Dive into the Wiki by reading the [Introduction]()
 
 ### For Maintainers
 
-9. [Checklist: new release]()
+9. [Checklist: new release](https://github.com/mite-standard/mite_data/wiki/Checklist:-new-release)
 
 
 
