@@ -115,6 +115,21 @@ Additionally, cross-links to databases, tailoring reaction terms, and evidence q
 
 After the form page, a preview allows to inspect the entry before submission. Make sure to check the reaction depiction as well as metadata for correctness. Once you hit submit, the entry will be deposited on the [MITE Data GitHub repository](https://github.com/mite-standard/mite_data/), where it will be picked up and reviewed by one of our expert reviewers. Feel free to participate in the discussion.
 
+# Examples
+
+Example for retired UniProt and Non-substrate
+> Single chlorination of carrier-bound S-isoleucine (L-Ile-S-KtzC) in the kutzneride pathway. UniProt A8CF92 retired. Non-substrate: allo-isoleucine.
+> ([MITE0000418](https://mite.lisc.univie.ac.at/repository/MITE0000418))
+
+Example for RDKit stereo chemistryerror
+> Hydroxylation of aminoacyl-S-carrier (3-chloro-β-tyrosyl-S-SgcC2) in the lidamycin pathway. Stereochemistry could not be depicted due to incompatibility with validation engine. Additional C-3-substituted substrates: iodine, bromine, chlorine, methyl, and non-substituted.
+> ([MITE0000414](https://mite.lisc.univie.ac.at/repository/MITE0000414))
+
+Example for non-substrate
+> Halogenation of ChlA precursor peptide in the chlorolassin pathway. Dichlorination is the most likely outcome. Terminal tryptophan (Pos: 14) is never chlorinated.
+> ([MITE0000406](https://mite.lisc.univie.ac.at/repository/MITE0000406))
+
+
 # Reporting bugs
 
 If you notice a bug or any other issue, please report it on the [MITE GitHub](https://github.com/mite-standard/mite_web/issues):
