@@ -1,5 +1,5 @@
 This tutorial gives an comprehensive overview about the MITE entry creation process.
-Detailed information about [biological databases]() and [reaction SMARTS creation]() can be found on their respective pages.
+Detailed information about [biological databases](https://github.com/mite-standard/mite_data/wiki/Appendix:-Biological-databases) and [reaction SMARTS creation](https://github.com/mite-standard/mite_data/wiki/Tutorial:-Reaction-SMARTS-tutorial) can be found on their respective pages.
 
 
 - [Finding enzymes and papers](#finding-enyzmes-and-papers)
@@ -136,4 +136,6 @@ If you notice a bug or any other issue, please report it on the [MITE GitHub](ht
 | [Ketcher](https://lifescience.opensource.epam.com/KetcherDemoSA/index.html)              | Drawing your reaction and creating SMILES and SMARTS                                        |
 | [Daylight SMARTS Theory](https://www.daylight.com/dayhtml/doc/theory/theory.smarts.html) | Documentation of the SMARTS language, for when you're unsure what a SMARTS expression means |
 | [Drytest SMARTS/SMILES reactions](https://mite.lisc.univie.ac.at/structure/dryrun)       | Checks your SMILES & SMARTS reactions for validity  |
+
+*Author(s) of this page: Marcel Fröhlich, Susanna Kummer, Mitja M. Zdouc*
 
