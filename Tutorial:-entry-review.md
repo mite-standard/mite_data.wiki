@@ -17,8 +17,9 @@ All submissions to the [MITE Submission System](https://mite.bioinformatics.nl/s
 
 If all is correct, confirm the review by hitting `Approve`
 
+<br>
 <img width="392" height="98" alt="image" src="https://github.com/user-attachments/assets/31a5434b-881f-4664-b7a1-e73a39287030" />
-
+<br>
 Figure 1: The approval button that completes and signs the entry as reviewed.
 
 ## FAQs
@@ -27,8 +28,8 @@ Figure 1: The approval button that completes and signs the entry as reviewed.
 - Q: An enzyme was submitted that is not a tailoring enzyme per se, e.g. precursor synthesis. What do we do with that? A: Such enzymes are out of scope of MITE. We still review the entry and give it a MITE accession number, but the enzyme will be retired right away to not show up on the webpage. This way, the effort of the contributor is preserved. Please make sure to add a comment indicating that it is not a tailoring enzyme.
 - Q: Can entries be rejected? A: Yes, but it should be only in exceptional cases as defined in the [GOVERNANCE](https://github.com/mite-standard/.github/blob/main/GOVERNANCE.md) file. If necessary, corrections can also be discussed in the comments of the PR. Additional reviewers can be consulted by tagging them (e.g. @mmzdouc)
 - Q: What is meant by the minimal common substructure? A: The minimal common substructure is the chemical substructure that is recognized by the enzyme. Some enzymes are very specific and only accept a specific substrate, others are promiscuous and recognize a broader range of substrates. This information is a key asset of MITE and very important to get right. For example, consider a promiscuous halogenase (Figure 2). This halogenase accepts a range of substrates containing phenol rings, and chlorinates the hydroxy group (Figure 1a). Therefore, it is legitimate to assume that the minimal common substructure the enzyme accepts is a phenol (Figure 1b). However, it is not legitimate to assume that the minimal common substructure is a methoxy group (Figure 2b), since this would also encompass substrates that are not covered by the experimental data, such as methanol.
-
+<br>
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/7bb4c1ab-b99b-4939-96cd-5d891b9fff90" />
-
+<br>
 Figure 2: Figure showing the relationship between experimentally verified substrates accepted by a putative promiscuous halogenase. In this example, the minimal common substrate substructure can be assumed to be a phenol, but not a methoxy group.
 
