@@ -8,13 +8,13 @@ Interested? Dive into the Wiki by reading the [Introduction]()
 
 ### For Contributors
 
-1. [Introduction]()
-2. [Database scope, entry explanation]()
-3. [Tutorial: MITE entry creation]()
-4. [Tutorial: Reaction SMARTS tutorial]()
-5. [Appendix: Biological databases]()
-6. [Frequently asked questions]()
-7. [Troubleshooting]()
+1. [Introduction](https://github.com/mite-standard/mite_data/wiki/Introduction)
+2. [Database scope, entry explanation](https://github.com/mite-standard/mite_data/wiki/Database-scope,-entry-explanation)
+3. [Tutorial: MITE entry creation](https://github.com/mite-standard/mite_data/wiki/Tutorial:-MITE-entry-creation)
+4. [Tutorial: Reaction SMARTS tutorial](https://github.com/mite-standard/mite_data/wiki/Tutorial:-Reaction-SMARTS-tutorial)
+5. [Appendix: Biological databases](https://github.com/mite-standard/mite_data/wiki/Appendix:-Biological-databases)
+6. [Frequently Asked Questions](https://github.com/mite-standard/mite_data/wiki/Frequently-asked-questions)
+7. [Troubleshooting](https://github.com/mite-standard/mite_data/wiki/Troubleshooting)
 
 ### For Reviewers
 
