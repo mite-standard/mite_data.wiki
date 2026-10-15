@@ -22,3 +22,5 @@ Enzymes are within the scope of MITE if they directly partake in natural product
 MITE does not contain any enzymes of the primary metabolism, since there are several other resources available for this case. Should an enzyme find its way into MITE that is not a tailoring enzyme, it will be retired.
 
 To stay true to its name (i.e. **Minimal** Information about a Tailoring Enzyme), MITE only supports a limited amount of data fields. Information that can be found elsewhere is usually cross-referenced. While we are open to amend our data schema, we try to keep it as compact as possible.
+
+*Author(s) of this page: Mitja M. Zdouc*
