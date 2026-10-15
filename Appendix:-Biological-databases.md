@@ -13,3 +13,6 @@ The other databases are used for cross-referencing the MITE entry with additiona
 | **RHEA ID**   | [Rhea](https://www.rhea-db.org/structuresearch)      | Repository of stoichiometrically balanced chemical and transport reactions.                                                                  | `37851`                                                       |
 | **EC Number** | [ExPASy](https://enzyme.expasy.org/index.html)       | Repository of enzyme reactions.                                                                                            | `1.21.1.1`                                                    |
 | **MIBiG** | [MIBiG](https://mibig.secondarymetabolites.org/)       | Repository of biosynthetic gene clusters.                                                                                           | `BGC0000001`                                                    |
+
+
+*Author(s) of this page: Marcel Fröhlich, Susanna Kummer, Mitja M. Zdouc*
