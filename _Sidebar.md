@@ -2,7 +2,7 @@
 
 ### For Contributors
 
-1. [Introduction]()
+1. [Introduction](https://github.com/mite-standard/mite_data/wiki/Introduction)
 2. [Database scope, entry explanation]()
 3. [Tutorial: MITE entry creation]()
 4. [Tutorial: Reaction SMARTS tutorial]()
