@@ -69,7 +69,7 @@ These IDs link the entry to external protein databases, where every enzyme is un
 
 ## Start the submission
 
-Entries are submitted via the [MITE submission portal](https://mite.lisc.univie.ac.at/submission/). Simply add your enzyme name in the form field, specify the UniProt ID or NCBI GenPept Accession, and click on `Start Submission`. Automated checks will make sure that the Accession ID exists and that it is not yet stored in UniProt. 
+Entries are submitted via the [MITE submission portal](https://mite.lisc.univie.ac.at/submission/). Simply add your enzyme name in the form field, specify the UniProt ID or NCBI GenPept Accession, and click on `Start Submission`. Automated checks will make sure that the Accession ID exists and that it is not yet described in MITE. 
 
 Next, you will be forwarded to a submission page where there are several form fields to fill in. Some of these fields are mandatory, others are optional.
 
