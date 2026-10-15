@@ -33,3 +33,6 @@ Figure 1: The approval button that completes and signs the entry as reviewed.
 <br>
 Figure 2: Figure showing the relationship between experimentally verified substrates accepted by a putative promiscuous halogenase. In this example, the minimal common substrate substructure can be assumed to be a phenol, but not a methoxy group.
 
+
+*Author(s) of this page: Mitja M. Zdouc*
+
