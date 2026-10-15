@@ -18,5 +18,5 @@
 |How is my contribution credited? How can I become a co-author on the next MITE publication?|During data submission, it is possible to specify an ORCID, which is then displayed associated to the entry on the MITE website. For details on authorship criteria, please see the document on project [Governance](https://github.com/mite-standard/.github/blob/main/GOVERNANCE.md).|
 
 
-
+*Author(s) of this page: Mitja M. Zdouc*
 
