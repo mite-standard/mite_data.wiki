@@ -110,13 +110,18 @@ Once the release is prepared, it is automatically grabbed and archived by [Zenod
 
 1. The automated artifact updates have caused a merge conflict! How can I fix that?
 This happens when an entry PR was manually merged and the automatically created artifacts were not successfully merged by the GitHub Bot before another entry PR was (manually) merged.
-In this case, the conflicting PR must be closed, and the artifacts must be manually generated locally.
+In this case, the conflicting PR must be closed, and the artifacts must be generated locally.
 
 *Nota bene: the following instructions assume that you have a working development installation of [mite_data](https://github.com/mite-standard/mite_data/)*
 
+Take note of the missing artifacts and run the following code
+
 ```
-TBA
+git pull
+uv run python pipeline/create_artifacts_single.py entry1.json
 ```
+
+Once all artifacts have been generated, they can be pushed back to remote.
 
 
 
